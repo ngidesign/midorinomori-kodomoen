@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="自然と遊び、のびのび育つ。みどりの森こども園の公式サイトです。園の生活や保育方針、園見学・イベント情報をご紹介します。"
+    />
+    <title>みどりの森こども園｜自然と遊び、のびのび育つ。</title>
+    <!-- OGP設定 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="みどりの森こども園" />
+    <meta property="og:description" content="自然と遊び、のびのび育つ。" />
+    <meta
+      property="og:image"
+      content="https://あなたの公開ドメイン/assets/hero-outdoor.webp"
+    />
+    <meta property="og:url" content="https://あなたの公開ドメイン/" />
+    <meta property="og:site_name" content="みどりの森こども園" />
+
+    <!-- X（旧Twitter）用 -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="みどりの森こども園" />
+    <meta name="twitter:description" content="自然と遊び、のびのび育つ。" />
+    <meta
+      name="twitter:image"
+      content="https://あなたの公開ドメイン/assets/hero-outdoor.webp"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へスキップ</a>
+
+    <!-- Header：ロゴ・グローバルナビ。スマホはJSで開閉するメニュー -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#top" aria-label="みどりの森こども園 トップ">
+          <span class="logo-mark" aria-hidden="true">🌱</span>
+          <span class="logo-text"
+            ><strong>みどりの森こども園</strong
+            ><small>MIDORI NO MORI KODOMOEN</small></span
+          >
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="global-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
+          <a href="#about">園について</a>
+          <a href="#nature">保育のこと</a>
+          <a href="#life">園での生活</a>
+          <a href="#food">給食・食育</a>
+          <a href="#news">お知らせ</a>
+          <a class="nav-cta" href="#reservation"
+            >見学・イベント予約 <span>↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Main visual：picture/imgで大きな写真、h1と2つのCTAを重ねる -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/hero-outdoor.webp"
+          alt="園庭で思いきり体を動かして遊ぶ子どもたち"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">PLAY, LEARN & GROW</p>
+          <h1 id="hero-title">自然と遊び、<br />のびのび育つ。</h1>
+          <p class="hero-copy">
+            見つけた！ できた！ なんだろう？<br />毎日の小さな発見が、子どもたちの大きな力になります。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-green" href="#reservation"
+              >園見学を予約する <span>→</span></a
+            >
+            <a class="button button-white" href="#events"
+              >イベントに参加する <span>→</span></a
+            >
+          </div>
+        </div>
+        <span class="hero-note">一人ひとりの「やってみたい」を大切に。</span>
+        <div class="hero-leaf leaf-one" aria-hidden="true">✳</div>
+        <div class="hero-leaf leaf-two" aria-hidden="true">✳</div>
+      </section>
+
+      <!-- About：articleで理念をまとめ、園長メッセージを添える -->
+      <section class="section about-section" id="about">
+        <div class="section-inner about-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">ABOUT US</p>
+            <h2>その子らしさが、<br /><span>育つ場所。</span></h2>
+            <p class="section-lead">
+              子どもたちの「好き」や「やってみたい」を受け止め、心と体の育ちをゆっくり見守ります。
+            </p>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              みどりの森こども園が大切にしているのは、子ども自身が感じ、考え、挑戦すること。土に触れたり、風の音に耳をすませたり、友だちと笑い合ったり。何気ない毎日の中にある体験を、豊かな学びにつなげていきます。
+            </p>
+            <div class="message-card">
+              <div class="message-icon" aria-hidden="true">🌼</div>
+              <div>
+                <strong>園長からのメッセージ</strong>
+                <p>
+                  子どもたち一人ひとりの歩幅を大切に、「今日も楽しかった！」と思える園でありたいと願っています。保護者の皆さまと一緒に成長を喜び合える場所をつくっていきます。
+                </p>
+                <small>園長　森の みどり</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-photo section-inner reveal">
+          <img
+            src="assets/classroom.webp"
+            alt="自然光が差し込む、木のぬくもりのある保育室"
+          />
+          <p>安心できる環境の中で、自分らしく過ごせる毎日を。</p>
+        </div>
+      </section>
+
+      <!-- Nature：写真カードをgridで配置 -->
+      <section class="section nature-section" id="nature">
+        <div class="section-inner">
+          <div class="center-heading reveal">
+            <p class="eyebrow">OUR CHILDCARE</p>
+            <h2>自然と遊ぶ保育</h2>
+            <p>五感をいっぱい使って、夢中になれる時間を。</p>
+          </div>
+          <div class="nature-grid">
+            <article class="nature-card reveal">
+              <img src="assets/climbing.webp" alt="遊具に挑戦する子ども" />
+              <div>
+                <span class="card-number">01</span>
+                <h3>やってみたい！に挑戦</h3>
+                <p>
+                  登る、走る、試してみる。小さな挑戦を見守り、自信につなげます。
+                </p>
+              </div>
+            </article>
+            <article class="nature-card nature-card-offset reveal">
+              <img
+                src="assets/cherry-walk.webp"
+                alt="春の木々の下を散歩する子どもたち"
+              />
+              <div>
+                <span class="card-number">02</span>
+                <h3>季節のうつろいを感じる</h3>
+                <p>草花や木の実、空の色。身近な自然との出会いを楽しみます。</p>
+              </div>
+            </article>
+            <article class="nature-card reveal">
+              <img
+                src="assets/children-smile.webp"
+                alt="友だちと笑顔で過ごす子どもたち"
+              />
+              <div>
+                <span class="card-number">03</span>
+                <h3>友だちと一緒に発見</h3>
+                <p>
+                  一緒に笑って、考えて、工夫して。人と関わる喜びを育みます。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Daily life：dlで時間と活動を対応させ、年間行事はリスト化 -->
+      <section class="section life-section" id="life">
+        <div class="section-inner">
+          <div class="center-heading reveal">
+            <p class="eyebrow">A DAY & EVENTS</p>
+            <h2>園での生活</h2>
+            <p>よく遊び、よく食べ、心地よく休む一日。</p>
+          </div>
+          <div class="life-layout">
+            <div class="schedule-card reveal">
+              <h3>1日のスケジュール</h3>
+              <dl class="schedule-list">
+                <div>
+                  <dt>7:30</dt>
+                  <dd>順次登園・自由遊び</dd>
+                </div>
+                <div>
+                  <dt>9:30</dt>
+                  <dd>朝の会・おやつ</dd>
+                </div>
+                <div>
+                  <dt>10:00</dt>
+                  <dd>戸外遊び・自然体験</dd>
+                </div>
+                <div>
+                  <dt>11:30</dt>
+                  <dd>給食</dd>
+                </div>
+                <div>
+                  <dt>12:30</dt>
+                  <dd>お昼寝・休息</dd>
+                </div>
+                <div>
+                  <dt>15:00</dt>
+                  <dd>おやつ・自由遊び</dd>
+                </div>
+                <div>
+                  <dt>16:00〜</dt>
+                  <dd>順次降園</dd>
+                </div>
+              </dl>
+              <p class="small-note">
+                ※年齢や季節によって活動・時間は異なります。
+              </p>
+            </div>
+            <div class="annual-card reveal">
+              <h3>四季を楽しむ年間行事</h3>
+              <ul class="season-list">
+                <li>
+                  <span class="season spring">春</span>
+                  <div>
+                    <strong>入園・進級お祝い会</strong
+                    ><small>春の自然さがし／親子遠足</small>
+                  </div>
+                </li>
+                <li>
+                  <span class="season summer">夏</span>
+                  <div>
+                    <strong>水遊び・夏まつり</strong
+                    ><small>野菜の収穫／七夕</small>
+                  </div>
+                </li>
+                <li>
+                  <span class="season autumn">秋</span>
+                  <div>
+                    <strong>運動あそびの会</strong
+                    ><small>おいもほり／秋のお散歩</small>
+                  </div>
+                </li>
+                <li>
+                  <span class="season winter">冬</span>
+                  <div>
+                    <strong>クリスマス会・節分</strong
+                    ><small>生活発表会／お別れ会</small>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Food：写真と説明を2カラムに -->
+      <section class="section food-section" id="food">
+        <div class="section-inner food-grid">
+          <div class="food-photo reveal">
+            <img
+              src="assets/children-smile.webp"
+              alt="食や遊びを通して友だちと過ごす子どもたち"
+            /><span>GOOD FOOD, HAPPY DAYS</span>
+          </div>
+          <div class="food-copy reveal">
+            <p class="eyebrow">FOOD & EDUCATION</p>
+            <h2>食べることは、<br />生きる力。</h2>
+            <p>
+              毎日の給食は、子どもたちの健やかな成長を支える大切な時間。食材の色や形、香りにふれながら、「食べるって楽しい！」という気持ちを育てます。
+            </p>
+            <ul class="check-list">
+              <li>旬の食材を取り入れた献立</li>
+              <li>みんなで楽しく食べる時間</li>
+              <li>野菜の栽培や収穫などの食育活動</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Events：イベントカード。予約CTAへアンカー -->
+      <section class="section events-section" id="events">
+        <div class="section-inner">
+          <div class="section-title-row reveal">
+            <div>
+              <p class="eyebrow">EVENTS</p>
+              <h2>地域の親子イベント</h2>
+              <p>園の雰囲気を、親子で気軽に体験してみませんか？</p>
+            </div>
+            <a class="text-link" href="#reservation"
+              >参加予約はこちら <span>→</span></a
+            >
+          </div>
+          <div class="event-grid">
+            <article class="event-card reveal">
+              <div class="event-date">
+                <small>毎月 第2火曜日</small
+                ><strong>10:00<span>〜</span>11:00</strong>
+              </div>
+              <div>
+                <span class="event-tag">親子で参加</span>
+                <h3>お庭で自然あそび</h3>
+                <p>
+                  季節の草花や木の実を見つけて、親子でのんびり遊びましょう。
+                </p>
+              </div>
+            </article>
+            <article class="event-card reveal">
+              <div class="event-date yellow-date">
+                <small>毎月 第4木曜日</small
+                ><strong>10:30<span>〜</span>11:30</strong>
+              </div>
+              <div>
+                <span class="event-tag tag-yellow">はじめて歓迎</span>
+                <h3>ちいさなおはなし会</h3>
+                <p>絵本や手遊びを楽しむ、親子のための小さなおはなし会です。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- News：timeにdatetimeを設定したお知らせ一覧 -->
+      <section class="section news-section" id="news">
+        <div class="section-inner news-inner">
+          <div class="news-heading reveal">
+            <p class="eyebrow">NEWS</p>
+            <h2>お知らせ</h2>
+            <p>園からの最新情報をお届けします。</p>
+          </div>
+          <ul class="news-list reveal">
+            <li>
+              <time datetime="2026-12-20">2026.12.20</time
+              ><span class="news-label">園から</span
+              ><a href="#reservation">年末年始の休園日について</a
+              ><span class="news-arrow">↗</span>
+            </li>
+            <li>
+              <time datetime="2026-12-10">2026.12.10</time
+              ><span class="news-label label-event">イベント</span
+              ><a href="#events">1月の親子イベント参加者を募集します</a
+              ><span class="news-arrow">↗</span>
+            </li>
+            <li>
+              <time datetime="2026-11-28">2026.11.28</time
+              ><span class="news-label">園から</span
+              ><a href="#life">冬の園での過ごし方を更新しました</a
+              ><span class="news-arrow">↗</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Reservation：labelと入力欄を紐づけたフォーム。送信処理はデモ表示 -->
+      <section class="section reservation-section" id="reservation">
+        <div class="section-inner reservation-inner">
+          <div class="reservation-intro reveal">
+            <p class="eyebrow">VISIT & JOIN US</p>
+            <h2>まずは、遊びに<br />来てみませんか？</h2>
+            <p>
+              園見学・親子イベントは、こちらからお申し込みいただけます。フォーム送信後、担当者よりご連絡する想定のデモフォームです。
+            </p>
+            <div class="reservation-note">
+              <span aria-hidden="true">☘</span>
+              お子さまと一緒のご参加、大歓迎です。
+            </div>
+          </div>
+          <form class="reservation-form reveal" id="reservation-form">
+            <h3>見学・イベント予約フォーム</h3>
+            <div class="form-row">
+              <label for="reserve-type">ご希望内容 <em>必須</em></label
+              ><select id="reserve-type" name="type" required>
+                <option value="">選択してください</option>
+                <option>園見学</option>
+                <option>お庭で自然あそび</option>
+                <option>ちいさなおはなし会</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="reserve-date">ご希望日 <em>必須</em></label
+              ><input type="date" id="reserve-date" name="date" required />
+            </div>
+            <div class="form-row">
+              <label for="parent-name">保護者のお名前 <em>必須</em></label
+              ><input
+                type="text"
+                id="parent-name"
+                name="name"
+                placeholder="例）森 花子"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="email">メールアドレス <em>必須</em></label
+              ><input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="例）sample@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="children-count">お子さまの人数</label
+              ><select id="children-count" name="children">
+                <option>1人</option>
+                <option>2人</option>
+                <option>3人以上</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">ご質問・ご相談（任意）</label
+              ><textarea
+                id="message"
+                name="message"
+                rows="3"
+                placeholder="気になることがあればご記入ください"
+              ></textarea>
+            </div>
+            <label class="privacy-check"
+              ><input type="checkbox" required />
+              <span>個人情報の取り扱いに同意します <em>必須</em></span></label
+            >
+            <button class="button button-green form-submit" type="submit">
+              入力内容を送信する <span>→</span>
+            </button>
+            <p
+              class="form-feedback"
+              id="form-feedback"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <p class="form-disclaimer">
+              ※このサンプルは画面上の動作確認用です。実際の予約受付にはサーバーやフォームサービスとの接続が必要です。
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <!-- Access：住所等は架空のサンプル。実際の園情報に差し替える -->
+      <section class="section access-section" id="access">
+        <div class="section-inner">
+          <div class="center-heading reveal">
+            <p class="eyebrow">ACCESS & CONTACT</p>
+            <h2>アクセス・お問い合わせ</h2>
+            <p>いつでもお気軽にお問い合わせください。</p>
+          </div>
+          <div class="access-grid">
+            <div class="access-info reveal">
+              <h3>みどりの森こども園</h3>
+              <dl>
+                <div>
+                  <dt>所在地</dt>
+                  <dd>神奈川県横浜市〇〇区〇〇 1-2-3</dd>
+                </div>
+                <div>
+                  <dt>電話番号</dt>
+                  <dd><a href="tel:0450000000">045-000-0000</a></dd>
+                </div>
+                <div>
+                  <dt>受付時間</dt>
+                  <dd>平日 9:00〜17:00</dd>
+                </div>
+                <div>
+                  <dt>アクセス</dt>
+                  <dd>〇〇駅から徒歩10分</dd>
+                </div>
+              </dl>
+              <a class="button button-outline" href="mailto:info@example.com"
+                >メールでお問い合わせ <span>→</span></a
+              >
+              <p class="small-note">
+                ※園名・住所・電話番号・交通案内は架空のサンプルです。公開前に実際の情報へ変更してください。
+              </p>
+            </div>
+            <div class="map-wrap reveal">
+              <iframe
+                title="横浜市周辺の地図"
+                src="https://maps.google.com/maps?q=%E6%A8%AA%E6%B5%9C%E5%B8%82&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer：補助ナビ・コピーライト -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="logo footer-logo" href="#top"
+          ><span class="logo-mark" aria-hidden="true">🌱</span
+          ><span class="logo-text"
+            ><strong>みどりの森こども園</strong
+            ><small>MIDORI NO MORI KODOMOEN</small></span
+          ></a
+        >
+        <p>自然と遊び、のびのび育つ。</p>
+        <nav aria-label="フッターメニュー">
+          <a href="#about">園について</a><a href="#life">園での生活</a
+          ><a href="#events">イベント</a><a href="#access">アクセス</a>
+        </nav>
+        <small class="copyright">© 2026 みどりの森こども園</small>
+      </div>
+    </footer>
+    <a class="to-top" href="#top" aria-label="ページの先頭へ">↑</a>
+  </body>
+</html>
